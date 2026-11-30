@@ -1,0 +1,2 @@
+铁塔模拟设备维护:http://121.40.131.151:8082/tower/sim-console.exe
+桌面窗口工具:http://121.40.131.151:8082/soft/windowtop.exe
