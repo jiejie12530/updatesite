@@ -1,2 +1,2 @@
-铁塔模拟设备维护|20261202.1326|cc79deba531586d3e28c6c152142093e589fbe4689a9ccfb144105eceab521f2|https://github.com/jiejie12530/updatesite/releases/download/v20261202.1326/sim-console.exe
+铁塔模拟设备维护|20261204.2319|5334259e589cf40e43935d633546640ee46af18cf594d705297c1aa7093d6a53|https://github.com/jiejie12530/updatesite/releases/download/v20261204.2319/sim-console.exe
 桌面窗口工具:http://121.40.131.151:8082/soft/windowtop.exe
